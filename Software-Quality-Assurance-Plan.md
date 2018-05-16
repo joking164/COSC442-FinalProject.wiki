@@ -19,6 +19,8 @@
 | 7             | 5/15/2018     | Sonar Lint Report Added          | Nick   |
 | 8             | 5/16/2018     | Ant Build Report Added           | Collin |
 | 9             | 5/16/2018     | Checkstyles Applied              | Joe    |
+| 10            | 5/16/2018     | Sonarcloud.io test coverage      | Nick   |
+
 #
 # Table of Contents
 ### 1. Introduction

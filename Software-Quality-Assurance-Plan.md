@@ -17,6 +17,7 @@
 | 5             | 5/7/2018      | UML Designs Added                | Andy   |
 | 6             | 5/14/2018     | SpotBug Report                   | Andy   |
 | 7             | 5/15/2018     | Sonar Lint Report Added          | Nick   |
+| 8             | 5/16/2018     | Ant Build Report Added           | Collin |
 #
 # Table of Contents
 ### 1. Introduction

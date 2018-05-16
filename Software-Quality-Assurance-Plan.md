@@ -50,8 +50,45 @@ Text
 Text
 # 
 # 3. Features To Be Tested
-Text
-#
+Features that were tested include components such as the server, client, resources, utilities, and more. These features were either tested and changed directly like classes such as: PathNode.java and NameCache.java. Other testing involved using tools like CodePro, Find Bugs, Ant Build Reports, and more. However not everything was tested in these components. A more detailed list can be found below.
+
+Server
+    Controls
+    Map Generating
+    Artificial Intelligence
+Client
+    Controller
+    Input
+Resources
+    Resource Mapping
+Utilities
+    Log Builder
+    Random Choice
+    Collection Utilities
+Options
+    Audio Mixer
+    Language
+    Lists
+    Mods
+    (More)Options
+Sound
+    Sound Player
+Networking
+    Messages
+Models
+    Abilities
+    Building
+    Colony
+    Trade
+    Colonize
+    Disaster
+    Equipment
+    Founding Fathers
+    Goods
+
+(**NOTE** MANY OF THESE ARE GENERIC BECAUSE THIS IS A LARGE PROJECT AND NAMING NUMEROUS SPECIFICS WOULD MAKE THE LIST LONG AND UNREADABLE)
+
+
 # 4. Features Not To Be Tested
 Text 
 #

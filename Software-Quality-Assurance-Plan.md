@@ -53,6 +53,7 @@ Text
 Features that were tested include components such as the server, client, resources, utilities, and more. These features were either tested and changed directly like classes such as: PathNode.java and NameCache.java. Other testing involved using tools like CodePro, Find Bugs, Ant Build Reports, and more. However not everything was tested in these components. A more detailed list can be found below.
 
 Server
+
     Controls
     Map Generating
     Artificial Intelligence

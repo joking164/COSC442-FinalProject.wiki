@@ -108,7 +108,7 @@ Text
 Text
 # 
 # 9. Change Management Procedures
-After a tester has made the changes needed and pushes them to their github branch. The tester would then create a pull request to the master branch. If the code has no conflicts and the code wasn’t broken by any changes then the branch will be merged with master. 
+After a tester has made the changes needed and pushes them to their GitHub branch. The tester would then create a pull request to the master branch. If the code has no conflicts and the code wasn’t broken by any changes then the branch will be merged with master. 
 #
 # 10. Sources
 Text 

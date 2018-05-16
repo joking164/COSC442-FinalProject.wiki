@@ -1,3 +1,3 @@
-Welcome to the COSC442-FinalProject wiki!
-
-Up to date analysis of our source can be viewed [HERE](https://sonarcloud.io/dashboard?id=nickschleicher-github)
+# COSC442 Final Project Wiki
+* Source Code analysis is available for viewing on [sonarcloud.io](https://sonarcloud.io/dashboard?id=nickschleicher-github)
+* Software Testing Plan and UML Diagram can be viewed on the links to the right

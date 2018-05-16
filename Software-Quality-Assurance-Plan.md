@@ -41,3 +41,74 @@ Text
 Text 
 #
 # 2. Test Items
+Text
+# 2.1 Program Modules
+Text
+# 2.2 User Procedures
+Text
+# 
+# 3. Features To Be Tested
+Text
+#
+# 4. Features Not To Be Tested
+Text 
+#
+# 5. Approach
+Text
+# 5.1 Component Testing
+Text
+# 5.2 Integration Testing
+Text
+# 5.3 Interface Testing
+Text
+# 5.4 Security Testing 
+Text
+# 5.5 Performance Testing
+Text
+# 5.6 Regression Testing
+Text
+# 5.7 Acceptance Testing
+Text
+# 5.8 Beta Testing 
+Text
+#
+# 6. Pass/Fail Criteria
+Text
+# 6.1 Suspension Criteria
+Text
+# 6.2 Resumption Criteria
+Text
+# 6.3 Approval Criteria
+Text
+# 
+# 7. Testing Process
+Text
+# 7.1 Test Deliverables
+Text
+# 7.2 Testing Tasks
+Text
+# 7.3 Responsibilities
+Text
+# 7.4 Resources
+Text
+# 7.5 Schedule
+Text
+#
+# 8. Environmental Requirements
+Text
+# 8.1 Hardware
+Text
+# 8.2 Software
+Text
+# 8.3 Security
+Text
+# 8.4 Tools
+Text
+# 8.5 Risks and Assumptions
+Text
+# 
+# 9. Change Management Procedures
+Text
+#
+# 10. Sources
+Text 

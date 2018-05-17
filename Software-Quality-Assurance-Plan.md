@@ -114,23 +114,23 @@ Models
 Text 
 #
 # 5. Approach
-Text
+The below testing methodologies specify how our game was tested to ensure quality while making modifications. The overall trend was to ensure that each phase of testing was completed prior to merging code into the master branch which is considered as our production ready code.
 # 5.1 Component Testing
-Text
+All unit tests are ran prior to committing through the ```ant testall``` command. All test cases must pass before merging to the master branch.
 # 5.2 Integration Testing
-Text
+Unit tests are ran in conjunction with each other to ensure that multiple components still work together.
 # 5.3 Interface Testing
-Text
+Manual testing was performed on different resolution sizes of the game prior to merging code into master branch.
 # 5.4 Security Testing 
-Text
+The actual game security is not a priority since it is only single player, however security and vulnerabilities in the code have been noted and can be viewed on [sonarcloud.io](https://sonarcloud.io/component_measures?id=nickschleicher-github&metric=Security)
 # 5.5 Performance Testing
-Text
+The game was played for a short period of time prior to merging into master to ensure no oddities in the code caused extended lag.
 # 5.6 Regression Testing
-Text
+The game was manual tested in areas that were touched by the modified code to ensure that no new bugs were introduced from the modifications.
 # 5.7 Acceptance Testing
-Text
+The game was manual tested prior to committing to master branch to ensure the core features of the game still worked.
 # 5.8 Beta Testing 
-Text
+No outside users have yet been chosen to test our game.
 #
 # 6. Pass/Fail Criteria
 Text

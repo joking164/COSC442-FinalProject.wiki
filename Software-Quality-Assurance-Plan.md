@@ -53,7 +53,11 @@ A program similar to UML Design is CodeCity, it basically analyses the code at h
 # 1.3 Scope
 Text 
 # 1.4 Definitions and Acronyms
-Text 
+
+UML: Unified Modeling Language
+IDE: Integrated Development Environment
+RAM: Random Access Memory
+ 
 #
 # 2. Test Items
 Text

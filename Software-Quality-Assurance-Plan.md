@@ -40,7 +40,7 @@
 
 This project revolves around the game “Free Colonization,” also known as “FreeCol.” A turn based game where the main goal is to create an independent nation. The main goal of the project is to analyze, comprehend, modify, and ideally improve the general structure of the source code. In order to achieve this goal, the usage of different and unique Eclipse plug-ins was encouraged.
 
-    Due to the variety of the plug-ins, two tools per team member were required. The ones encouraged the most, revolve around analyzing code complexity levels, bug identification, refactoring, and overall code quality improvement. The content delivered will consist of several reports, screenshots providing evidence, modified code, UML diagrams, and different elements present in the contents of the game.    
+Due to the variety of the plug-ins, two tools per team member were required. The ones encouraged the most, revolve around analyzing code complexity levels, bug identification, refactoring, and overall code quality improvement. The content delivered will consist of several reports, screenshots providing evidence, modified code, UML diagrams, and different elements present in the contents of the game.    
 # 1.1 Objectives
 
 The project at hand goes by the name FreeCol, (Free Colonization), which is an “a turn-based strategy game based on the old game Colonization, and similar to Civilization. The objective of the game is to create an independent nation.” In which the group will utilize several different sources, mostly found on the Eclipse Marketplace, in order to demonstrate development regarding the different objectives set at the beginning of the semester.

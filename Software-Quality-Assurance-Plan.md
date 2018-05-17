@@ -71,7 +71,8 @@ In order to test the different elements of the project several different tools w
 
 Some of the resources used are listed in section 10. With appropriate hyperlinks to their respective websites. The installations were performed as indicated in their respective websites, however in some instances, such as X-Ray installation was impossible due to the fact that Eclipse didn’t recognize the respective files any longer.
 # 2.1 Program Modules
-Text
+
+The modules were kept to package size in order to ensure the completeness of each analysis performed, avoid excess time overhead during analysis, and prevent any data corruption from happening. The distribution of the task during this projects were more general, as in everyone took care of their respective tools using the entire code that composes the project.
 # 2.2 User Procedures
 Text
 # 

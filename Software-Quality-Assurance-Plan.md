@@ -37,15 +37,12 @@
 # 1. Introduction 
 text
 # 1.1 Objectives
+
 The project at hand goes by the name FreeCol, (Free Colonization), which is an “a turn-based strategy game based on the old game Colonization, and similar to Civilization. The objective of the game is to create an independent nation.” In which the group will utilize several different sources, mostly found on the Eclipse Marketplace, in order to demonstrate development regarding the different objectives set at the beginning of the semester.
-
-    The main scope of the team was to analyze the foundation of the source code in order to rectify/modify/refactor any and all possible flaws identified through the use of several different tools. In order to achieve this, each member of the team decided to use two unique programming tools of their choosing. 
-
-    Among the selected tools utilized on Eclipse, we can highlight CodePro, EclEmma, Git, JUnit, UML Lab Modeling IDE, CodeCity Sonarlint, and  SpotBug. Each of this tools was used throughout the development time allotted and as such constant test was run in order to ensure that any changes made, were documented correctly and appropriately. This was how the team originally planned to work. 
-
-    The major milestones and activities are registered on page 2 of this document. In which a revision date, short description, and author are registered. There was no budget available during the development of the project. 
-
-    In order to achieve several of the milestones we reached, several minor mistakes almost became a necessity. The reason was inexperience, the majority of the team had never worked with a project as extensive and complex as this one. This generated confusion, stress, and frustration. In order to successfully use several of the tools we selected, we had to approach source files in an individual manner in order to avoid excessive overhead during compilation time.
+The main scope of the team was to analyze the foundation of the source code in order to rectify/modify/refactor any and all possible flaws identified through the use of several different tools. In order to achieve this, each member of the team decided to use two unique programming tools of their choosing. 
+Among the selected tools utilized on Eclipse, we can highlight CodePro, EclEmma, Git, JUnit, UML Lab Modeling IDE, CodeCity Sonarlint, and  SpotBug. Each of this tools was used throughout the development time allotted and as such constant test was run in order to ensure that any changes made, were documented correctly and appropriately. This was how the team originally planned to work. 
+The major milestones and activities are registered on page 2 of this document. In which a revision date, short description, and author are registered. There was no budget available during the development of the project. 
+In order to achieve several of the milestones we reached, several minor mistakes almost became a necessity. The reason was inexperience, the majority of the team had never worked with a project as extensive and complex as this one. This generated confusion, stress, and frustration. In order to successfully use several of the tools we selected, we had to approach source files in an individual manner in order to avoid excessive overhead during compilation time.
 
 # 1.2 Testing Strategy
 Text

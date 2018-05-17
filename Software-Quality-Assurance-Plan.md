@@ -111,8 +111,10 @@ Models
 
 
 # 4. Features Not To Be Tested
-Text 
-#
+
+There are a few features that remain untouched. Specifically from the source files there are aspects of the client feature that are untested, this includes: files from the control, gui, and networking aspects. The metaserver and tool features remained untested in the source files as well.
+	In the build files the networking section of the client and server features again remains untouched as well as the metaserver. Testing was also not done on the logging feature.
+
 # 5. Approach
 The below testing methodologies specify how our game was tested to ensure quality while making modifications. The overall trend was to ensure that each phase of testing was completed prior to merging code into the master branch which is considered as our production ready code.
 # 5.1 Component Testing

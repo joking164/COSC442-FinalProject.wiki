@@ -47,13 +47,15 @@ The major milestones and activities are registered on page 2 of this document. I
 In order to achieve several of the milestones we reached, several minor mistakes almost became a necessity. The reason was inexperience, the majority of the team had never worked with a project as extensive and complex as this one. This generated confusion, stress, and frustration. In order to successfully use several of the tools we selected, we had to approach source files in an individual manner in order to avoid excessive overhead during compilation time.
 
 # 1.2 Testing Strategy
+
 The main approach to the project was focused on a package-analysis-level, this was selected in order to ensure it was possible to generate test results in a plausible compilation time, and also to avoid any sort excessive run-time during compilation, that eventually led to frozen screens, incomplete processes, and terminal crashes. 
 Metric measurement and analysis regarding method’s complexity levels. In order to verify that complexity levels are within an acceptable range, several readings were performed utilizing different tools, such as CodePro and Clover (Discarded). The main idea was that after utilizing CodePro and discovering all red flags returned from the tool, they were to be fixed in order to ensure the complex level of the code does not generate alerts. Several follow-up check-ups were performed afterward in order to ensure no changes created more alerts.
 There was also the creation of UML Diagrams for each class present in the project. The main idea behind this part of the analysis was to display the complexity of the project in regards to methods, classes, and design. However; due to the sheer size of the project, in addition to the lack of memory size / RAM it was impossible to generate a general UML diagram for the entire project. Due to this issue, it was decided that a singular file approach was a more appropriate solution. There was only one drawback, and that was that the tool used for the UML generations tends to modify the files in several instances, which by consequence made the project uncompilable. In order to avoid corrupting the main project, it was concluded that it was for the best of the team to keep that branch of the project separated.
 A program similar to UML Design is CodeCity, it basically analyses the code at hand and displays it as an interactive, navigable 3D city. While the packages are displayed as the districts in which the buildings are located. Everything that is visible depicts a chosen software metric, as in the polymetric views of the code crawler.
 
 # 1.3 Scope
-Text 
+
+Due to the nature of the development process majority of the updates in the project were scheduled in order to ensure no unintended modifications occurred. The focus point of the project was located on the “main” branch of the repository, any and all new development occurred in new branches, and only when everyone was aware of any new upcoming information the merge was performed. Constant compiling/testing was performed in order to ensure FreeCol was still functional.
 # 1.4 Definitions and Acronyms
 
 UML: Unified Modeling Language

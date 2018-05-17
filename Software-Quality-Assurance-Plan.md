@@ -68,6 +68,8 @@ RAM: Random Access Memory
 # 2. Test Items
 
 In order to test the different elements of the project several different tools were required, Some of which we had previous experience with, and some that we had to select and familiarize ourselves with. Some of them were more useful than other. This due to the fact that some tools required large amounts of processing memory, in some instances we didn’t have enough; other tools produced too much overhead time, to the point that the Eclipse compiler crashed and the processes was never completed.
+
+Some of the resources used are listed in section 10. With appropriate hyperlinks to their respective websites. The installations were performed as indicated in their respective websites, however in some instances, such as X-Ray installation was impossible due to the fact that Eclipse didn’t recognize the respective files any longer.
 # 2.1 Program Modules
 Text
 # 2.2 User Procedures
@@ -200,4 +202,7 @@ There are hundreds of different tools we could have used to analyze our code but
 After a tester has made the changes needed and pushes them to their GitHub branch. The tester would then create a pull request to the master branch. If the code has no conflicts and the code wasn’t broken by any changes then the branch will be merged with master. 
 #
 # 10. Sources
-Text 
+http://www.freecol.org/
+https://wettel.github.io/codecity.html
+https://marketplace.eclipse.org/content/x-ray-software-visualization
+https://marketplace.eclipse.org/content/checkstyle-plug

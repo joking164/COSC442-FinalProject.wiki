@@ -160,7 +160,7 @@ The deliverables from the testing process was an assortment of different reports
 * Ant Build Report
 * UML Report
 * Sonar Cloud Report 
-* CodeCity Report<br/>
+* CodeCity Report<br/><br/>
 These reports helped us to analyze and understand the code more and how the code was working. 
 # 7.2 Testing Tasks
 Analyzing the code is an important step when it comes to writing test cases. We need to learn as much as we can about the program so that we know how it works and know how to fix the bugs efficiently and without causing any other bugs in the process. First we researched different tools that could help us learn as much as we can about the code. Then we decided which tools we would use based on how useful the data it provided us with was and how easy it was to use. After selecting which tools we would use to analyze the code we had to read the documentation so we knew how to use the tool. Then we used the tool and generated a report from the data the tool provided us and saved it in our repository. This required strong analytic skills to identify which tools would provide us with good data and which ones would provide us with redundant or hard to read data. 
@@ -188,7 +188,7 @@ As a team we decided to analyze the code deeply to figure out what is going wron
 * UML Lab Modeling IDE - used to create a UML diagram that could display how the classes are working together and the code’s hierarchy. 
 * CodeCity - used to analyze the code and find any problems and bugs in the code that should be fixed.
 * Sonarlint - used to analyze the code and provide us with useful information about the code including code coverage, bugs, and vulnerabilities. 
-* SpotBug - used to analyze the code and find any bugs in the code that need to be fixed.<br/>
+* SpotBug - used to analyze the code and find any bugs in the code that need to be fixed.<br/><br/>
 All of these tools would require one to have a basic understanding of what they do which could easily be obtained by reading about the tool in their published documentation. All these tools provided useful information into what needs to be fixed in the code and ways to improve the code as well. 
 # 8.5 Risks and Assumptions
 There are hundreds of different tools we could have used to analyze our code but our main setback was the fact that nobody had any previous experience working on this project before and with a project of this size if you don’t understand what the code is doing then any changes being made would most likely be redundant or a further setback. With the time that we had we did our best to find as many bugs as possible and to understand the code so that when we made any changes we didn’t introduce more bugs than we killed in the process. A codebase this large would take much longer than two months to analyze but unfortunately that is all the time we had. The documentation for the project was thorough which helped us to understand the code more but with a project of this size it’s going to take more than reading the documentation to understand. What we did to overcome these obstacles is that we generated many different reports so that we could understand the code better and see where the bugs are. After we do this we are going to carefully change the bugs so that we don’t break any other parts of the project or introduce more bugs as a direct effect of the change.  

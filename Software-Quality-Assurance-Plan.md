@@ -14,12 +14,13 @@
 | 2             | 4/24/2018     | Lower CC of direction change     | Nick   |
 | 3             | 4/26/2018     | Got rid of all red flags but one | Collin |
 | 4             | 4/30/2018     | More Reports                     | Collin |
-| 5             | 5/7/2018      | UML Designs Added                | Andy   |
-| 6             | 5/14/2018     | SpotBug Report                   | Andy   |
-| 7             | 5/15/2018     | Sonar Lint Report Added          | Nick   |
-| 8             | 5/16/2018     | Ant Build Report Added           | Collin |
-| 9             | 5/16/2018     | Checkstyles Applied              | Joe    |
-| 10            | 5/16/2018     | Sonarcloud.io test coverage      | Nick   |
+| 5             | 5/7/2018      | Lint net.sf.freecol.server.ai    | Nick   |
+| 6             | 5/7/2018      | UML Designs Added                | Andy   |
+| 7             | 5/14/2018     | SpotBug Report                   | Andy   |
+| 8             | 5/15/2018     | Upload source to sonarcloud.io   | Nick   |
+| 9             | 5/16/2018     | Ant Build Report Added           | Collin |
+| 10            | 5/16/2018     | Checkstyles Applied              | Joe    |
+| 11            | 5/16/2018     | Sonarcloud.io test coverage      | Nick   |
 
 #
 # Table of Contents

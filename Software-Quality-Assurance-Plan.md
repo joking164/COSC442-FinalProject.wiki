@@ -152,30 +152,46 @@ When the bug which stopped testing has been resolved, testing will be resumed.
 Test results will be approved if all test cases are ran and passed.
 # 
 # 7. Testing Process
-Text
+For each test report generated we make sure that all the packages are covered in the test report and that the data we receive is useful to us. We research the report generating tools thoroughly and once we decide which one to use we use it. We have to make sure that the data from these tools aren’t redundant or useless so sometimes even after selecting a tool the data received we might have already generated in another report so another tool would need to be selected for use.
 # 7.1 Test Deliverables
-Text
+The deliverables from the testing process was an assortment of different reports that we used to analyze the code. The reports that we generated were: 
+*CodePro Audit Report
+*CodePro Dependency Report
+*Ant Build Report
+*UML Report
+*Sonar Cloud Report 
+*CodeCity Report
+These reports helped us to analyze and understand the code more and how the code was working. 
 # 7.2 Testing Tasks
-Text
+Analyzing the code is an important step when it comes to writing test cases. We need to learn as much as we can about the program so that we know how it works and know how to fix the bugs efficiently and without causing any other bugs in the process. First we researched different tools that could help us learn as much as we can about the code. Then we decided which tools we would use based on how useful the data it provided us with was and how easy it was to use. After selecting which tools we would use to analyze the code we had to read the documentation so we knew how to use the tool. Then we used the tool and generated a report from the data the tool provided us and saved it in our repository. This required strong analytic skills to identify which tools would provide us with good data and which ones would provide us with redundant or hard to read data. 
 # 7.3 Responsibilities
-Text
+One of the developers on our team was in charge of creating the additional feature since he had some good ideas about what he was going to do and how he was going to do it. That left the rest of us to generate reports and analyze the code. The responsibilities of each of us left is to find the best tools to use that could provide us with as much information about the code as possible without having to jump through multiple hoops to use the tool. Each of us provided valuable reports to the repository in which by the end we were able to tell what each class was doing and how it was working with the rest of the code. Unfortunately, we ran out of time before we could really start testing the product since the program was so large. 
 # 7.4 Resources
-Text
+One developer will be assigned to work on the feature while the other three developers will be in charge of analyzing the code and generating reports. We will be using various different tools that we are able to find on the internet that will provide useful data. Other resources include people that we know that have experience testing or forums highlighting good tools to use to give us a good idea of which tools are best. 
 # 7.5 Schedule
-Text
+First the developer should research what tool they are thinking of using. Once a decision is made, further research should be conducted in order to be sure that is the tool that would be best. Once the best tool is determined the developer should then read the documentation to learn more about the tool and how to use it. Then the tool should be used on the program and after the tool is finished executing or all the steps have been complete a report should be generated. This process could take anywhere from 1-2 weeks per tool to be sure the analysis of the code is of a high quality. 
 #
 # 8. Environmental Requirements
-Text
+Testing should be done in an IDE of your choice as long as you have the Java Development Kit installed on your device. We will also be using Slack to communicate so downloading that application is required as well. The specific hardware being used is different for every tester and as long as the device is able to install Slack, the JDK, and an IDE for development then the device is sufficient for use. Everyone should keep their passwords secure to keep any outsiders from publishing code to our code repository. There are a number of tools online that should be used to provide the most thorough testing of the software in the time provided to us.
 # 8.1 Hardware
-Text
+The hardware needed is any computer with at least 8GB of RAM to run the tests quickly and efficiently. Any standard modem/router will be sufficient as long as it is able to provide a stable internet connection.
 # 8.2 Software
-Text
+Any operating is sufficient for use as long as the Java Development Kit (JDK) is installed. Git should also be installed in order to publish code and changes to the code base. The IDE of your choice (NetBeans, Eclipse, JetBrains, etc.)  is also required in order to manipulate the code and run the test cases. Downloading Slack is required since this will be our means of communication. 
 # 8.3 Security
-Text
+Testers should not be sharing their password information with anyone in an effort to protect the repository from being altered by any external user. 
 # 8.4 Tools
-Text
+As a team we decided to analyze the code deeply to figure out what is going wrong and ways that we could fix the code. We also didn’t want to break the entire program and sometimes didn’t understand what our changes could cause so we were very hesitant to change anything if we didn’t first know what it was doing. To analyze and learn more about the code we used the following tools: 
+*CodePro - used to analyze and audit the code to find errors and other potentially harmful bugs in the code.  
+*EclEmma - used to analyze the coverage of the existing test cases and of any test cases produced.
+*Git - used to push and pull code to and from our code repository
+*JUnit - used to test the test cases in the project 
+*UML Lab Modeling IDE - used to create a UML diagram that could display how the classes are working together and the code’s hierarchy. 
+*CodeCity - used to analyze the code and find any problems and bugs in the code that should be fixed.
+*Sonarlint - used to analyze the code and provide us with useful information about the code including code coverage, bugs, and vulnerabilities. 
+*SpotBug - used to analyze the code and find any bugs in the code that need to be fixed.
+All of these tools would require one to have a basic understanding of what they do which could easily be obtained by reading about the tool in their published documentation. All these tools provided useful information into what needs to be fixed in the code and ways to improve the code as well. 
 # 8.5 Risks and Assumptions
-Text
+There are hundreds of different tools we could have used to analyze our code but our main setback was the fact that nobody had any previous experience working on this project before and with a project of this size if you don’t understand what the code is doing then any changes being made would most likely be redundant or a further setback. With the time that we had we did our best to find as many bugs as possible and to understand the code so that when we made any changes we didn’t introduce more bugs than we killed in the process. A codebase this large would take much longer than two months to analyze but unfortunately that is all the time we had. The documentation for the project was thorough which helped us to understand the code more but with a project of this size it’s going to take more than reading the documentation to understand. What we did to overcome these obstacles is that we generated many different reports so that we could understand the code better and see where the bugs are. After we do this we are going to carefully change the bugs so that we don’t break any other parts of the project or introduce more bugs as a direct effect of the change.  
 # 
 # 9. Change Management Procedures
 After a tester has made the changes needed and pushes them to their GitHub branch. The tester would then create a pull request to the master branch. If the code has no conflicts and the code wasn’t broken by any changes then the branch will be merged with master. 

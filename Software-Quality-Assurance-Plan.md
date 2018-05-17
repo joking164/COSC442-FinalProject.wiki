@@ -122,7 +122,7 @@ Unit tests are ran in conjunction with each other to ensure that multiple compon
 # 5.3 Interface Testing
 Manual testing was performed on different resolution sizes of the game prior to merging code into master branch.
 # 5.4 Security Testing 
-The actual game security is not a priority since it is only single player, however security and vulnerabilities in the code have been noted and can be viewed on [sonarcloud.io](https://sonarcloud.io/component_measures?id=nickschleicher-github&metric=Security)
+Security and vulnerabilities in the code have been noted and can be viewed on [sonarcloud.io](https://sonarcloud.io/component_measures?id=nickschleicher-github&metric=Security), these vulnerabilities are worked on being resolved.
 # 5.5 Performance Testing
 The game was played for a short period of time prior to merging into master to ensure no oddities in the code caused extended lag.
 # 5.6 Regression Testing

@@ -66,7 +66,8 @@ RAM: Random Access Memory
  
 #
 # 2. Test Items
-Text
+
+In order to test the different elements of the project several different tools were required, Some of which we had previous experience with, and some that we had to select and familiarize ourselves with. Some of them were more useful than other. This due to the fact that some tools required large amounts of processing memory, in some instances we didn’t have enough; other tools produced too much overhead time, to the point that the Eclipse compiler crashed and the processes was never completed.
 # 2.1 Program Modules
 Text
 # 2.2 User Procedures

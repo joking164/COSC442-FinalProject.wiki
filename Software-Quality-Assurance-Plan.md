@@ -133,7 +133,7 @@ The game was manual tested prior to committing to master branch to ensure the co
 No outside users have yet been chosen to test our game.
 #
 # 6. Pass/Fail Criteria
-Text
+An item passed testing if the unit test(s) related to that item ran fully to success after modifying code around that item. If it did not run to success, that item failed testing.
 # 6.1 Suspension Criteria
 Text
 # 6.2 Resumption Criteria

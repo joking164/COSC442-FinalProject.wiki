@@ -67,14 +67,17 @@ RAM: Random Access Memory
 #
 # 2. Test Items
 
-In order to test the different elements of the project several different tools were required, Some of which we had previous experience with, and some that we had to select and familiarize ourselves with. Some of them were more useful than other. This due to the fact that some tools required large amounts of processing memory, in some instances we didn’t have enough; other tools produced too much overhead time, to the point that the Eclipse compiler crashed and the processes was never completed.
+In order to test the different elements of the project several different tools were required, Some of which we had previous experience with, and some that we had to select and familiarize ourselves with. Some of them were more useful than others. This due to the fact that some tools required large amounts of processing memory, in some instances we didn’t have enough; other tools produced too much overhead time, to the point that the Eclipse compiler crashed and the processes were never completed.
 
 Some of the resources used are listed in section 10. With appropriate hyperlinks to their respective websites. The installations were performed as indicated in their respective websites, however in some instances, such as X-Ray installation was impossible due to the fact that Eclipse didn’t recognize the respective files any longer.
 # 2.1 Program Modules
 
-The modules were kept to package size in order to ensure the completeness of each analysis performed, avoid excess time overhead during analysis, and prevent any data corruption from happening. The distribution of the task during this projects were more general, as in everyone took care of their respective tools using the entire code that composes the project.
+The modules were kept to package size in order to ensure the completeness of each analysis performed, avoid excess time overhead during analysis, and prevent any data corruption from happening. The distribution of the task during this projects was more general, as in everyone took care of their respective tools using the entire code that composes the project.
 # 2.2 User Procedures
-Text
+
+In order to ensure that all testing and documentation was documented correctly, everyone performed their test several times on their local repositories, in order to ensure the results were consistent a few time before and after making any modifications to the source code.
+    In order to ensure all tests were performed correctly, everyone made sure to follow recommended procedures found in the plug-ins descriptions, details, manuals (for those that had one). Also when documenting changes on the repository everyone made sure to keep up with the newest version of the “master” branch and performed any new thing with the “new” code available.
+
 # 
 # 3. Features To Be Tested
 Features that were tested include components such as the server, client, resources, utilities, and more. These features were either tested and changed directly like classes such as: PathNode.java and NameCache.java. Other testing involved using tools like CodePro, Find Bugs, Ant Build Reports, and more. However not everything was tested in these components. A more detailed list can be found below.

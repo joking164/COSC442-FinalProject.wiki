@@ -55,7 +55,9 @@ Text
 # 1.4 Definitions and Acronyms
 
 UML: Unified Modeling Language
+
 IDE: Integrated Development Environment
+
 RAM: Random Access Memory
  
 #

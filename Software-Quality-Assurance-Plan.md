@@ -137,9 +137,9 @@ An item passed testing if the unit test(s) related to that item ran fully to suc
 # 6.1 Suspension Criteria
 In the event that a bug (very high priority) related to an item prevents tests from being able to run, then all testing will be suspended. 
 # 6.2 Resumption Criteria
-When the bug which stopped testing has been resolved, then testing will be resumed.
+When the bug which stopped testing has been resolved, testing will be resumed.
 # 6.3 Approval Criteria
-Text
+Test results will be approved if all test cases are ran and passed.
 # 
 # 7. Testing Process
 Text

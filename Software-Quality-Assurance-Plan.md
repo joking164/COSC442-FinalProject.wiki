@@ -21,6 +21,8 @@
 | 9             | 5/16/2018     | Ant Build Report Added           | Collin |
 | 10            | 5/16/2018     | Checkstyles Applied              | Joe    |
 | 11            | 5/16/2018     | Sonarcloud.io test coverage      | Nick   |
+| 12            | 5/16/2018     | Add javadocs                     | Nick   |
+| 13            | 5/16/2018     | Add spaceship feature            | Nick   |
 
 #
 # Table of Contents
